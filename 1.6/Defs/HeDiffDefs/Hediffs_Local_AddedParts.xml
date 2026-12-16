@@ -2,9 +2,9 @@
 <Defs>
   <HediffDef ParentName="AddedBodyPartBase">
     <defName>CIWSNamiAI</defName>
-    <label>纳米机器人</label>
+    <label>Nanobots</label>
     <labelNoun>纳米机器人</labelNoun>
-    <description>纳米机器人.</description>
+    <description>Nanobots.</description>
     <descriptionHyperlinks>
       <ThingDef>CIWSNamiAI</ThingDef>
     </descriptionHyperlinks>
@@ -39,8 +39,8 @@
   </HediffDef>
   <ThingDef ParentName="BodyPartBionicBase">
     <defName>CIWSNamiAI</defName>
-    <label>纳米机器人</label>
-    <description>纳米级的通用机器人，在血液中工作，能增强宿主的意识，视觉，操作及血液过滤。</description>
+    <label>Nanobots</label>
+    <description>A nanoscale general-purpose robot that operates within the bloodstream and enhances the host’s consciousness, vision, motor functions, and blood filtration.</description>
     <descriptionHyperlinks>
       <RecipeDef>InstallCIWSNamiAI</RecipeDef>
     </descriptionHyperlinks>
@@ -54,12 +54,12 @@
   </ThingDef>
   <RecipeDef ParentName="SurgeryInstallBodyPartArtificialBase">
     <defName>InstallCIWSNamiAI</defName>
-    <label>注入纳米机器人</label>
-    <description>注入纳米机器人.</description>
+    <label>Inject Nanobots</label>
+    <description>Inject nanobots.</description>
     <descriptionHyperlinks>
       <ThingDef>CIWSNamiAI</ThingDef>
     </descriptionHyperlinks>
-    <jobString>注入纳米机器人.</jobString>
+    <jobString>Inject nanobots.</jobString>
     <ingredients>
       <li>
         <filter>
@@ -82,9 +82,9 @@
   </RecipeDef>
   <HediffDef ParentName="AddedBodyPartBase">
     <defName>CIWSFanyiJiaya</defName>
-    <label>语言翻译假牙</label>
+    <label>Language translation: dentures</label>
     <labelNoun>语言翻译假牙</labelNoun>
-    <description>在一颗普通的假牙里面植入了微型语言翻译设备，砍价利器。</description>
+    <description>A miniature language translation device implanted inside an ordinary false tooth—a powerful tool for haggling.</description>
     <descriptionHyperlinks>
       <ThingDef>CIWSFanyiJiaya</ThingDef>
     </descriptionHyperlinks>
@@ -111,8 +111,8 @@
   </HediffDef>
   <ThingDef ParentName="BodyPartBionicBase">
     <defName>CIWSFanyiJiaya</defName>
-    <label>语言翻译假牙</label>
-    <description>语言翻译假牙.</description>
+    <label>Language translation: dentures</label>
+    <description>Language translation: dentures.</description>
     <descriptionHyperlinks>
       <RecipeDef>InstallCIWSNamiAI</RecipeDef>
     </descriptionHyperlinks>
@@ -126,12 +126,12 @@
   </ThingDef>
   <RecipeDef ParentName="SurgeryInstallBodyPartArtificialBase">
     <defName>InstallCIWSFanyiJiaya</defName>
-    <label>安装语言翻译假牙</label>
-    <description>安装语言翻译假牙.</description>
+    <label>Install language translation "dentures"</label>
+    <description>Install language translation.</description>
     <descriptionHyperlinks>
       <ThingDef>CIWSFanyiJiaya</ThingDef>
     </descriptionHyperlinks>
-    <jobString>安装语言翻译假牙.</jobString>
+    <jobString>Install language translation.</jobString>
     <ingredients>
       <li>
         <filter>
@@ -154,9 +154,9 @@
   </RecipeDef>
   <HediffDef ParentName="AddedBodyPartBase">
     <defName>CIWSZhinengTui</defName>
-    <label>智能仿生腿</label>
+    <label>Smart Bionic Leg</label>
     <labelNoun>智能仿生腿</labelNoun>
-    <description>结合人体工学和罗罗公司出品的MB62引擎制作而成，动力强劲。</description>
+    <description>Designed with ergonomics in mind and powered by Rolls-Royce’s MB62 engine, it delivers powerful performance.</description>
     <descriptionHyperlinks>
       <ThingDef>CIWSZhinengTui</ThingDef>
     </descriptionHyperlinks>
@@ -179,8 +179,8 @@
   </HediffDef>
   <ThingDef ParentName="BodyPartBionicBase">
     <defName>CIWSZhinengTui</defName>
-    <label>智能仿生腿</label>
-    <description>智能仿生腿.</description>
+    <label>Smart Bionic Leg</label>
+    <description>Smart Bionic Leg.</description>
     <descriptionHyperlinks>
       <RecipeDef>InstallCIWSNamiAI</RecipeDef>
     </descriptionHyperlinks>
@@ -194,12 +194,12 @@
   </ThingDef>
   <RecipeDef ParentName="SurgeryInstallBodyPartArtificialBase">
     <defName>InstallCIWSZhinengTui</defName>
-    <label>安装智能仿生腿</label>
-    <description>安装智能仿生腿.</description>
+    <label>Installing the Smart Bionic Leg</label>
+    <description>Install the Smart Bionic Leg.</description>
     <descriptionHyperlinks>
       <ThingDef>CIWSZhinengTui</ThingDef>
     </descriptionHyperlinks>
-    <jobString>安装智能仿生腿.</jobString>
+    <jobString>Install the Smart Bionic Leg.</jobString>
     <ingredients>
       <li>
         <filter>

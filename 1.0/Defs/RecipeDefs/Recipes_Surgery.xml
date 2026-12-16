@@ -13,10 +13,10 @@
   <!-- natural -->
   <RecipeDef ParentName="SurgeryFlesh">
     <defName>InstallCIWSNamiAI</defName>
-    <label>注入纳米机器人</label>
-    <description>注入中。</description>
+    <label>Inject Nanobots</label>
+    <description>Injecting...</description>
     <workerClass>Recipe_InstallArtificialBodyPart</workerClass>
-    <jobString>注入纳米机器人。</jobString>
+    <jobString>Inject nanobots.</jobString>
     <workAmount>2000</workAmount>
     <surgerySuccessChanceFactor>1.1</surgerySuccessChanceFactor>
     <skillRequirements>
@@ -55,10 +55,10 @@
   </RecipeDef>
   <RecipeDef ParentName="SurgeryFlesh">
     <defName>InstallCIWSFanyiJiaya</defName>
-    <label>安装语言翻译假牙</label>
-    <description>安装中。</description>
+    <label>Install language translation "dentures"</label>
+    <description>Installing...</description>
     <workerClass>Recipe_InstallArtificialBodyPart</workerClass>
-    <jobString>安装语言翻译假牙。</jobString>
+    <jobString>Install language translation "dentures."</jobString>
     <workAmount>2000</workAmount>
     <surgerySuccessChanceFactor>1.1</surgerySuccessChanceFactor>
     <skillRequirements>
@@ -97,10 +97,10 @@
   </RecipeDef>
   <RecipeDef ParentName="SurgeryFlesh">
     <defName>InstallCIWSZhinengTui</defName>
-    <label>安装智能仿生腿</label>
-    <description>安装中。</description>
+    <label>Installing the Smart Bionic Leg</label>
+    <description>Installing...</description>
     <workerClass>Recipe_InstallArtificialBodyPart</workerClass>
-    <jobString>安装智能仿生腿。</jobString>
+    <jobString>Install the Smart Bionic Leg.</jobString>
     <workAmount>2000</workAmount>
     <surgerySuccessChanceFactor>1.1</surgerySuccessChanceFactor>
     <skillRequirements>

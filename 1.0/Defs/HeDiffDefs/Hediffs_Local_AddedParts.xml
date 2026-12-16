@@ -8,7 +8,7 @@
   <!-- Added body parts -->
   <HediffDef ParentName="AddedBodyPartBase">
     <defName>CIWSNamiAI</defName>
-    <label>纳米机器人</label>
+    <label>Nanobots</label>
     <labelNoun>纳米机器人</labelNoun>
     <comps>
       <li Class="HediffCompProperties_VerbGiver">
@@ -54,7 +54,7 @@
   </HediffDef>
   <HediffDef ParentName="AddedBodyPartBase">
     <defName>CIWSFanyiJiaya</defName>
-    <label>语言翻译假牙</label>
+    <label>Language translation: dentures</label>
     <labelNoun>语言翻译假牙</labelNoun>
     <spawnThingOnRemoved>CIWSFanyiJiaya</spawnThingOnRemoved>
     <stages>
@@ -78,7 +78,7 @@
   </HediffDef>
   <HediffDef ParentName="AddedBodyPartBase">
     <defName>CIWSZhinengTui</defName>
-    <label>智能仿生腿</label>
+    <label>Smart Bionic Leg</label>
     <labelNoun>智能仿生腿</labelNoun>
     <spawnThingOnRemoved>CIWSZhinengTui</spawnThingOnRemoved>
     <stages>
